@@ -16,6 +16,8 @@ permalink: /weeks/week-11/
  (上圖/戀愛腦面)
  ![圖片說明]({{ '/assets/images/w11-02.jpg' | relative_url }}) 
  (上圖/冷淡面)
+ ![圖片說明]({{ '/assets/images/w10-02.jpg' | relative_url }}) 
+(上圖/製作過程)
  
 ## FRICTION｜摩擦
 
