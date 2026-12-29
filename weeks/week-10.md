@@ -7,13 +7,14 @@ permalink: /weeks/week-10/
 
 # 生態時鐘
 
-> 請保留具體的現場、材料、語句或身體感受。
+> 考除了時、分、秒之外，還有哪些方式能讓人感受時間。
 
 ## TRACE｜痕跡
 
-![圖片說明]({{ '/assets/images/w11-01.jpg' | relative_url }}) 
-![圖片說明]({{ '/assets/images/w11-03.jpg' | relative_url }}) 
+這次做鐘工作坊，我們開始製作一個「戀愛不對等鐘」，用同一座鐘的兩面，呈現兩個人在關係中不同的時間節奏。
 ![圖片說明]({{ '/assets/images/w11-02.jpg' | relative_url }}) 
+![圖片說明]({{ '/assets/images/w11-03.jpg' | relative_url }}) 
+![圖片說明]({{ '/assets/images/w11-01.jpg' | relative_url }}) 
 
 ## FRICTION｜摩擦
 
