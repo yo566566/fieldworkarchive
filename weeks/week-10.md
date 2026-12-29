@@ -12,11 +12,11 @@ permalink: /weeks/week-10/
 ## TRACE｜痕跡
 
 這次做鐘工作坊，我們開始製作一個「戀愛不對等鐘」，用同一座鐘的兩面，呈現兩個人在關係中不同的時間節奏。一面以秒針與分針表示「每分每秒都在想妳」；另一面則以時針表示另一個人的回應頻率，可能隔了幾個小時，才敷衍地回一則訊息。作品在本週尚未完成，預計下週繼續製作。
-![圖片說明]({{ '/assets/images/w11-02.jpg' | relative_url }}) 
+![圖片說明]({{ '/assets/images/w10-02.jpg' | relative_url }}) 
 (上圖/製作過程)
-![圖片說明]({{ '/assets/images/w11-01.jpg' | relative_url }}) 
+![圖片說明]({{ '/assets/images/w10-01.jpg' | relative_url }}) 
 (上圖/每分每秒都在想妳面)
-![圖片說明]({{ '/assets/images/w11-03.jpg' | relative_url }}) 
+![圖片說明]({{ '/assets/images/w10-03.jpg' | relative_url }}) 
 (上圖/敷衍對象面)
 課堂介紹的《“Untitled” (Perfect Lovers)》也讓我聯想到我們的戀愛不對等鐘。將兩個鐘放在一起，就會逐漸有不同節奏的誤差；而我們想呈現的，是同一段關係裡，兩個人對等待與回應的誤差。
 
