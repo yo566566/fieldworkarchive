@@ -35,7 +35,8 @@ permalink: /weeks/week-16/
 
 ## DOCUMENTATION｜作品紀錄
 
-放入能夠理解作品空間、尺度、材料與互動關係的圖片。
+![圖片說明]({{ '/assets/images/w16-01.jpg' | relative_url }})
+
 
 建議包含：
 
