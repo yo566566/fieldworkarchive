@@ -7,3 +7,4 @@ permalink: /weeks/week-14/
 
 # 準備日
 
+前往碧華布街剪布樣來使用
