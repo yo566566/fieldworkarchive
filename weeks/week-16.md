@@ -36,6 +36,12 @@ permalink: /weeks/week-16/
 ## DOCUMENTATION｜作品紀錄
 
 ![圖片說明]({{ '/assets/images/w16-01.jpg' | relative_url }})
+<video controls playsinline preload="metadata" style="width: 100%;">
+  <source
+    src="{{ '/assets/images/arcade_salon_title_fixed.mp4' | relative_url }}"
+    type="video/mp4">
+  你的瀏覽器不支援影片播放。
+</video>
 
 
 建議包含：
