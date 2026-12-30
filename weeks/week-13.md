@@ -7,21 +7,28 @@ permalink: /weeks/week-13/
 
 # 未來與期末提案
 
-> 請保留具體的現場、材料、語句或身體感受。
+> 期末想法慢慢確定了，要趕快開始做。
 
 ## TRACE｜痕跡
 
-放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
-
+ ![圖片說明]({{ '/assets/images/w13-01.jpg' | relative_url }}) 
+ ![圖片說明]({{ '/assets/images/w13-02.jpg' | relative_url }}) 
+ ![圖片說明]({{ '/assets/images/w13-03.jpg' | relative_url }}) 
+ ![圖片說明]({{ '/assets/images/w13-04.jpg' | relative_url }}) 
+ ![圖片說明]({{ '/assets/images/w13-05.jpg' | relative_url }}) 
+ ![圖片說明]({{ '/assets/images/w13-06.jpg' | relative_url }}) 
+ ![圖片說明]({{ '/assets/images/w13-07.jpg' | relative_url }}) 
+ ![圖片說明]({{ '/assets/images/w13-08.jpg' | relative_url }}) 
+ ![圖片說明]({{ '/assets/images/w13-09.jpg' | relative_url }}) 
+ ![圖片說明]({{ '/assets/images/w13-10.jpg' | relative_url }}) 
+ ![圖片說明]({{ '/assets/images/w13-11.jpg' | relative_url }}) 
+ ![圖片說明]({{ '/assets/images/w13-12.jpg' | relative_url }}) 
+ 
 ## FRICTION｜摩擦
 
-描述一個沒有如預期發生的瞬間。
-
-## CONNECTION｜連結
-
-選擇本週閱讀或課堂案例中的一個概念。它如何改變你對上述瞬間的理解？
+中間放棄了「共創」的形式，使主題更具焦。
 
 ## NEXT MOVE｜下一步
 
-如果把這個發現轉化成工具、介面、規則、身體技術或作品，你下一步會測試什麼？
+包包製作
 
